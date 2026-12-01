@@ -5,7 +5,7 @@
 ![Bootstrap](https://img.shields.io/badge/UI-Bootstrap%205.3-purple)
 ![License](https://img.shields.io/badge/License-MIT-green)
  
-UniFix is an open-source, full-stack issue management platform built for Ethiopian universities. It enables students and teachers to report campus problems, administrators to review and route tickets, and specialist staff (Solvers) to resolve them — all in one unified system with real-time notifications, ticket chat, and SLA tracking.
+UniFix is an open-source, full-stack issue management platform built for Ethiopian universities, developed by Yonas Leykun. It enables students and teachers to report campus problems, administrators to review and route tickets, and specialist staff (Solvers) to resolve them — all in one unified system with real-time notifications, ticket chat, and SLA tracking.
  
 ## 🎯 Why UniFix?
  
@@ -293,5 +293,5 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
  
 ## 👨‍💻 Authors
  
-Built by the UniFix development team at **Debre Berhan University**.
+Built and maintained by **Yonas Leykun** ([@yonasleykun27](https://github.com/yonasleykun27)).
  
